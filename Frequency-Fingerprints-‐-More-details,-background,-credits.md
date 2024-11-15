@@ -1,5 +1,6 @@
-## What the program does
+# Frequency Fingerprints - More details, background, credits
 
+## What the program does
 The Frequency Fingerprint totals up all the pitches of notes of the work, weighted by the number of times each note was played and how long it was held. You can then both hear and see the results. Average & most commonly played pitches are also shown.
 
 It then plays all notes of the entire piece simultaneously, with notes that were played more often throughout the work louder, less frequent notes/pitches softer, and notes/pitches never played completely silent.
