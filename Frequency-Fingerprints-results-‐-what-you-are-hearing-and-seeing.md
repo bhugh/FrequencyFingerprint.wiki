@@ -1,6 +1,6 @@
 Below is a description of what you see in the results of the MIDI version of Frequency Fingerprints. The Audio File version is similar but adds a few additional components.
 
-*   For each separate file you upload, these results are shown:
+For each separate file you upload, these results are shown:
  * **Average pitch** - calculated two ways: A simple count of notes played, or a weighted count taking into consideration how long the note was held
  * **Most commonly played note**
  * **A control box to play the sound file of the Frequency Fingerprint.** You can play the sound from your browser, or click the three dots menu to save the file.
